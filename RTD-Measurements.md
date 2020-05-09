@@ -35,3 +35,17 @@ The pin 4 should have a voltage drop due to the current temperature of the Pt100
 For 117 Ohms we expect a value on pin 4 of around 118 mV:
 
 ![pin 4 of INA826](https://i.imgur.com/2xC0nCS.png)
+
+### Warning due to error on v1 of the project:
+
+The first version of this project had an issue where the pin 4 of the U8 of the -12V power supply was not connecting to Vext. This is now fixed. But if you see that this is not the case on your version, then you can solder a small wire between C32 and R21 which are located extremely close to each other and would connect the right nets together. Just make sure you connect the right part of the R21 and C32 (since they are double-sided components), you should connect the insides of these components.
+
+### Installation of 3.5 mm jacks
+
+I recommend not installing the jacks just yet so that you can test the INA826 without the jacks.
+
+Leave them for last. And do not install the R6 and R27 resistors on the v1 version of the project since that connectivity test is not working as of this version. It's unknown if I will add a patch for this, or instead just fall back on the use of one connectivity check CONNGD+.
+
+You could install these resistors, and it won't break anything, you will just have a different behaviour which you should be aware of. If you install these, then when no RTD sensor is connected to the J1s connectors then the voltage on the RTD- net (pin 1 of INA826) will be somewhere around 3.8 V making the INA826 saturate at 12V surely making the LM311 throw a critical error. The original expected behaviour was not to throw a critical error but instead have a CONNGD net go from +5V (ok) to 0V (error) all of this **WITHOUT** tripping a critical failure on the digital outputs of the CF (U_IsolationOut in main schematic).
+
+**Also this happens only if you do not provide +5V externally or if the internal +5V power supply is off.**
