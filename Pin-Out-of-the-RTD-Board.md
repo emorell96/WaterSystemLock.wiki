@@ -1,0 +1,2 @@
+In the bottom image you can find the pin out of the board. The connectors next to the notch are the analog outputs. RTDV is the analog RTD voltage from 0 to 5V for 0V = 15C, 5V = 45C. So multiply the voltage by 6 and sum by 15. ``Temperature (C) = Voltage*6+15``
+![Pin Out](https://i.imgur.com/I6sAG8f.png)
