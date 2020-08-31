@@ -20,6 +20,8 @@ From the Gerber Files and ODB++ files, you can generate your own stencil which c
 
 I recommend for a first time user, installing manually (with a hot air rework station) even if slower since it will allow you to become familiarized with the components and workings of the PCB. Indeed you can progressively test the board. You should first install the power supply components, then the INA826 and all its passive components. At this stage, you can already provide power to the board (+15-17V through the barrel jack) and test some of the features with a Pt100 or with a known resistor of around 100 Ohms (that resistor needs to be wired using a 3 wire method!). Then you can proceed with the LM311 and its passives and test that part of the circuit. Finally, you can install the isolation parts (digital isolators and buffers for the analog signals).
 
+Furthermore, you should leave the through hole components for last since these will make soldering the surface mount components way harder.
+
 ### Testing the INA826:
 Check: https://imgur.com/a/YNT4naN
 This is the first stage of testing. We check voltage values at different points of the circuit and see if they match expectations. I suggest using an oscilloscope probe and connect the oscilloscope's ground (i.e. the building's ground) to the power supply by earthing the power supply. This will mean that you'll have to be more careful probing but it has the advantage you won't have to add a ground to the probe. Since the ground will already be common to both. Watch out that all measurements will be relative to the building's ground!
