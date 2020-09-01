@@ -1,0 +1,2 @@
+This is the universal power supply that I have designed to provide +12V, -12V, 5V, -5V. The board has outputs that should in theory be able to provide up to 3 Amps with appropriate cooling. If that's the use case, then I'd recommend editing the Altium PCB designs to use a heavier Copper Weight and manufacture it with a heavier Copper Weight. Use the most available in the fab to allow for more current on the power planes.
+
