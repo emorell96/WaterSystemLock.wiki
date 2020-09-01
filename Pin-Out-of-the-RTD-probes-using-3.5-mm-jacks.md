@@ -1,0 +1,2 @@
+This project uses the 3 wire RTDs like these ones from [Omega](https://assets.omega.com/spec/PR-10.pdf). The RTD is symbolized as a resistor (International standard) with 3 wires. 2 of them coming from the same side of the RTD and another from the other (same colors on the RTDs). You need to wire as shown on the diagram while trying to keep the same length as much as possible.
+![RTD pin out](https://i.imgur.com/xHtiCfw.png)
