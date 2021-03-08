@@ -1,0 +1,1 @@
+Go to: https://www.altium.com/solutions/academic-programs/student-licenses and fill out the form with your UCSB email.
